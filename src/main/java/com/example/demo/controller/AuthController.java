@@ -32,9 +32,8 @@ public class AuthController {
         String username = credentials.get("username");
         String password = credentials.get("password");
 
-        // 验证用户名和密码
+
         if (USERNAME.equals(username) && PASSWORD.equals(password)) {
-            // 生成JWT令牌（使用0.9.1版本兼容的builder）
             String token = Jwts.builder()
                     .setSubject(username)
                     .setIssuedAt(new Date())
